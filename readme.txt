@@ -1,2 +1,2 @@
-This is simple file
+This is sample file
 Created for Jenkins Demo

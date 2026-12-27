@@ -29,7 +29,7 @@ pipeline {
             steps {
                 echo 'Testing'
                 script {
-                    def url = 'https://test-env-jenkins-nakahara.s3.us-west-2.amazonaws.com/index.html'
+                    def url = 'https://test-env-jenkins-nakahara.s3.us-west-2.amazonaws.com/index1.html'
                     def response = sh(script: "curl -s -o /dev/null -w '%{http_code}' '$url'", returnStdout: true)
 
                     if (response == '200') {
